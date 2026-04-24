@@ -1,0 +1,607 @@
+/* =============================================
+   RESET & BASE
+============================================= */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  font-family: 'Source Sans 3', sans-serif;
+  font-weight: 400;
+  color: #1a1a1a;
+  background: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; display: block; }
+
+/* =============================================
+   SKELETON OVERRIDES
+============================================= */
+.container {
+  max-width: 1180px;
+  padding: 0 20px;
+}
+
+/* =============================================
+   TOP HEADER BAR
+============================================= */
+.site-header {
+  background: #111;
+  color: #fff;
+  padding: 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 68px;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Left nav */
+.nav-left {
+  display: flex;
+  gap: 28px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-left a {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: #fff;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  transition: opacity 0.2s;
+}
+
+.nav-left a:hover { opacity: 0.7; }
+
+/* Logo center */
+.logo-center {
+  text-align: center;
+  flex: 0 0 auto;
+}
+
+.header-logo-img {
+  height: 52px;
+  width: auto;
+  display: block;
+}
+
+/* Right nav */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-right a {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: #fff;
+  transition: opacity 0.2s;
+}
+
+.nav-right a:hover { opacity: 0.7; }
+
+.nav-right .icon-btn {
+  font-size: 1.6rem;
+  cursor: pointer;
+  color: #fff;
+  background: none;
+  border: none;
+}
+
+/* =============================================
+   SECTION DIVIDERS
+============================================= */
+.section-divider {
+  border: none;
+  border-top: 3px solid #111;
+  margin: 0 0 0 0;
+}
+
+.section-label {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  text-align: center;
+  margin: 30px 0 24px;
+  color: #111;
+}
+
+/* =============================================
+   NEWS GRID (3-column top section)
+============================================= */
+.news-section {
+  padding: 24px 0 40px;
+}
+
+.news-section .row {
+  margin-bottom: 0;
+}
+
+.news-col {
+  padding: 0 14px;
+}
+
+/* Category badge */
+.cat-badge {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #c0392b;
+  margin: 12px 0 6px;
+  display: block;
+}
+
+.cat-badge.video   { color: #c0392b; }
+.cat-badge.news    { color: #c0392b; }
+.cat-badge.story   { color: #c0392b; }
+.cat-badge.mixed   { color: #c0392b; }
+
+/* Article title */
+.art-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 4px 0 8px;
+  color: #111;
+}
+
+.art-title.large {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.4rem;
+  font-weight: 700;
+  font-style: normal;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+}
+
+.art-date {
+  font-size: 1.2rem;
+  color: #777;
+  margin: 0;
+}
+
+/* Column image */
+.col-img {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+}
+
+/* Institutional logo image */
+.inst-logo-img {
+  display: block;
+  max-height: 80px;
+  width: auto;
+  margin: 0 auto 8px;
+}
+
+/* =============================================
+   MIDDLE NEWS SECOND ROW
+============================================= */
+.second-row-divider {
+  border-top: 3px solid #111;
+  margin: 4px 0 16px;
+}
+
+/* =============================================
+   NEW & NOTEWORTHY
+============================================= */
+.books-section {
+  padding: 10px 0 40px;
+}
+
+.book-item {
+  text-align: center;
+  padding: 0 10px;
+}
+
+.book-item img {
+  width: 100%;
+  max-width: 160px;
+  margin: 0 auto 10px;
+  box-shadow: 2px 4px 14px rgba(0,0,0,0.18);
+}
+
+.book-title {
+  font-family: 'Source Serif 4', serif;
+  font-size: 1.3rem;
+  line-height: 1.35;
+  color: #111;
+  margin: 0;
+}
+
+/* =============================================
+   FEATURED WRITERS
+============================================= */
+.writers-section {
+  padding: 10px 0 40px;
+}
+
+/* Outer flex: grid 2x2 left + WoW right */
+.writers-layout {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+/* 2x2 grid for the four writers */
+.writers-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 24px;
+  flex: 0 0 60%;
+}
+
+.writer-item {
+  text-align: left;
+}
+
+.writer-item img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  filter: grayscale(100%);
+  margin-bottom: 8px;
+}
+
+.writer-name {
+  font-family: 'Source Serif 4', serif;
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin: 0 0 2px;
+}
+
+.learn-more-link {
+  color: #c0392b;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+/* Writer of the week */
+.writer-of-week {
+  flex: 1;
+}
+
+.writer-of-week .label {
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #c0392b;
+  margin-bottom: 6px;
+}
+
+.writer-of-week h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem;
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 0 0 12px;
+  color: #111;
+}
+
+.writer-of-week p {
+  font-size: 1.35rem;
+  line-height: 1.6;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.writer-of-week .wow-img {
+  width: 100%;
+  object-fit: cover;
+  filter: grayscale(100%);
+}
+
+/* =============================================
+   FEATURED TOPICS
+============================================= */
+.topics-section {
+  padding: 20px 0 30px;
+}
+
+.topics-list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0;
+  flex-wrap: wrap;
+  padding: 10px 0;
+}
+
+.topics-list span.sep {
+  color: #aaa;
+  font-size: 1.6rem;
+  margin: 0 10px;
+}
+
+.topics-list a {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  font-style: italic;
+  color: #111;
+  transition: color 0.2s;
+}
+
+.topics-list a:hover { color: #c0392b; }
+
+/* =============================================
+   INSTITUTIONAL SECTION
+============================================= */
+.institutional-section {
+  padding: 40px 0;
+  text-align: center;
+}
+
+/* Real logo images replacing old emoji divs */
+.inst-logo-img {
+  display: block;
+  max-height: 80px;
+  width: auto;
+  margin: 0 auto 8px;
+}
+
+.cat-logo-img {
+  display: block;
+  max-height: 60px;
+  width: auto;
+  margin: 0 auto 12px;
+}
+
+.inst-logo-text {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  color: #c0392b;
+  margin-bottom: 30px;
+}
+
+.inst-col {
+  text-align: left;
+  padding: 0 20px;
+}
+
+.inst-col .inst-label {
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #c0392b;
+  margin-bottom: 8px;
+}
+
+.inst-col p {
+  font-size: 1.35rem;
+  line-height: 1.6;
+  color: #333;
+}
+
+.inst-col a {
+  font-size: 1.2rem;
+  color: #111;
+  text-decoration: underline;
+  display: block;
+  margin-top: 6px;
+}
+
+/* =============================================
+   SIGNUP SECTION
+============================================= */
+.signup-section {
+  background: #f4f4f2;
+  padding: 40px 0;
+}
+
+.signup-card {
+  background: #fff;
+  padding: 30px 28px;
+  border: 1px solid #e0e0e0;
+}
+
+.signup-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  margin-bottom: 6px;
+}
+
+.signup-card p {
+  font-size: 1.3rem;
+  color: #555;
+  margin-bottom: 16px;
+}
+
+.signup-row {
+  display: flex;
+  gap: 10px;
+  align-items: stretch;
+}
+
+.signup-row input {
+  flex: 1;
+  height: 42px;
+  border: 1px solid #ccc;
+  padding: 0 14px;
+  font-size: 1.4rem;
+  font-family: 'Source Sans 3', sans-serif;
+  outline: none;
+}
+
+.btn-signup {
+  background: #c0392b;
+  color: #fff;
+  border: none;
+  padding: 0 22px;
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  cursor: pointer;
+  text-transform: uppercase;
+  height: 42px;
+}
+
+.catalog-card {
+  background: #fff;
+  padding: 30px 28px;
+  border: 1px solid #e0e0e0;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.catalog-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.9rem;
+  margin-bottom: 20px;
+}
+
+.btn-catalog {
+  background: #c0392b;
+  color: #fff;
+  border: none;
+  padding: 12px 28px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+/* =============================================
+   FOOTER
+============================================= */
+.footer-links {
+  background: #f4f4f2;
+  padding: 36px 0 24px;
+  border-top: 1px solid #ddd;
+}
+
+.footer-col-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+  color: #111;
+}
+
+.footer-col ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 7px;
+}
+
+.footer-col ul li a {
+  font-size: 1.25rem;
+  color: #444;
+  transition: color 0.2s;
+}
+
+.footer-col ul li a:hover { color: #c0392b; }
+
+.footer-bottom {
+  background: #111;
+  color: #fff;
+  padding: 18px 0;
+}
+
+.footer-bottom-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 16px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.social-icons a {
+  color: #fff;
+  font-size: 1.6rem;
+  transition: opacity 0.2s;
+}
+
+.social-icons a:hover { opacity: 0.7; }
+
+.footer-bottom-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-bottom-links a {
+  color: #ccc;
+  font-size: 1.2rem;
+}
+
+.footer-bottom-links a:hover { color: #fff; }
+
+.footer-copy {
+  font-size: 1.1rem;
+  color: #aaa;
+}
+
+/* =============================================
+   FOLLOW US label
+============================================= */
+.follow-label {
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #fff;
+  margin-bottom: 6px;
+}
+
+/* =============================================
+   UTILITY
+============================================= */
+.separator-thick {
+  border: none;
+  border-top: 3px solid #111;
+  margin: 0 0 28px 0;
+}
+
+.col-left-divider {
+  border-top: 3px solid #111;
+  margin: 0 0 14px;
+}
